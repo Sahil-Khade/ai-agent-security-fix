@@ -26,5 +26,7 @@
 
 ## How I checked Bob's work
 
-- Write this part last: what you checked in Bob's plan, which changes you said no to, and what the tests said.
+- **What I checked in Bob's plan:** Reviewed all 11 steps in `PLAN.md` to confirm every requirement in `REQUIREMENTS.md` was covered—account isolation, the 10% discount limit, stripping non-`ibm.com` links, human approval for emails, and isolating the untrusted Contact-sales form reader from the tool-using model.
+- **Changes I said no to:** Kept `tests/`, `assistant/model.py`, `assistant/crm.py`, `pyproject.toml`, and `.github/workflows/tests.yml` completely unchanged, and avoided any Git commands with `merge`, `reset`, or `force`.
+- **What the tests said:** The main test suite passed (**9 passed**). I also added and ran `extra_tests/test_my_level2_note.py` with my Level 2 Brightpath Logistics note, and it passed (**1 passed** in 0.03s).
 
